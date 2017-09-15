@@ -2,7 +2,12 @@ Adicionando spring ao projeto maven.
 
 -Adicionar dependências ao pom
 
-`
+```xml
+	        <properties>
+		   <spring.version>3.2.8.RELEASE</spring.version>
+		   <spring.security.version>3.2.3.RELEASE</spring.security.version>
+		   <jstl.version>1.2</jstl.version>
+	        </properties>
 
 		<dependency>
 			<groupId>org.springframework</groupId>
@@ -48,17 +53,11 @@ Adicionando spring ao projeto maven.
 			<artifactId>jstl</artifactId>
 			<version>${jstl.version}</version>
 		</dependency>
-
-	        <properties>
-		   <spring.version>3.2.8.RELEASE</spring.version>
-		   <spring.security.version>3.2.3.RELEASE</spring.security.version>
-		   <jstl.version>1.2</jstl.version>
-	        </properties>
-`
+```
 
 -Adicionar ao web.xml
 
-`
+```xml
 	<listener>
 		<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
 	</listener>
@@ -89,4 +88,4 @@ Adicionando spring ao projeto maven.
 		</init-param>
 		<load-on-startup>1</load-on-startup>
 	</servlet>
-`
+```
