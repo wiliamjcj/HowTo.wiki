@@ -1,13 +1,9 @@
 Adicionando spring ao projeto maven.
 
 -Adicionar dependências ao pom
+
 `
-<properties>
-		<spring.version>3.2.8.RELEASE</spring.version>
-		<spring.security.version>3.2.3.RELEASE</spring.security.version>
-		<jstl.version>1.2</jstl.version>
-	</properties>
-<!-- Spring -->
+
 		<dependency>
 			<groupId>org.springframework</groupId>
 			<artifactId>spring-core</artifactId>
@@ -51,4 +47,11 @@ Adicionando spring ao projeto maven.
 			<groupId>jstl</groupId>
 			<artifactId>jstl</artifactId>
 			<version>${jstl.version}</version>
-		</dependency>`
+		</dependency>
+
+	        <properties>
+		   <spring.version>3.2.8.RELEASE</spring.version>
+		   <spring.security.version>3.2.3.RELEASE</spring.security.version>
+		   <jstl.version>1.2</jstl.version>
+	        </properties>
+`
