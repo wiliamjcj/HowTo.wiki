@@ -1,6 +1,6 @@
 Adicionando spring ao projeto maven.
 
--Adicionar dependências ao pom
+-Adicionar dependências ao pom.xml
 
 ```xml
 	        <properties>
@@ -45,7 +45,6 @@ Adicionando spring ao projeto maven.
 			<artifactId>spring-faces</artifactId>
 			<version>2.2.0.RELEASE</version>
 		</dependency>
-
 
 		<!-- jstl for jsp page -->
 		<dependency>
