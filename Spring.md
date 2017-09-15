@@ -57,7 +57,9 @@ Adicionando spring ao projeto maven.
 `
 
 -Adicionar ao web.xml
-`<listener>
+
+`
+	<listener>
 		<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
 	</listener>
 	<context-param>
