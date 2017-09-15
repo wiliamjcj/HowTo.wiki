@@ -138,3 +138,26 @@ Adicionando spring ao projeto maven.
 	</function>
 </facelet-taglib>
 ```
+-Criar o arquivo /WEB-INF/spring-security.xml
+
+```xml
+<beans:beans xmlns="http://www.springframework.org/schema/security"
+	xmlns:beans="http://www.springframework.org/schema/beans" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
+	http://www.springframework.org/schema/security
+	http://www.springframework.org/schema/security/spring-security-3.2.xsd">
+
+	<http use-expressions="true" >
+	 <intercept-url pattern="/**"  access="isAnnonymous()" /> 
+	</http>
+
+	<beans:bean id="userDetailsService" class="packagename.UserDetailServiceImpl" ></beans:bean>
+
+	<authentication-manager>
+		<authentication-provider user-service-ref="userDetailsService" ></authentication-provider>
+	</authentication-manager>
+
+</beans:beans>
+```
