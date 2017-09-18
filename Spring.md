@@ -88,8 +88,11 @@ Adicionando spring ao projeto maven.
 		<load-on-startup>1</load-on-startup>
 	</servlet>
 ```
+**-Arquivos de configuração**
 
--Criar o arquivo /WEB-INF/mvc-config.xml
+_OBS: Para remover o spring do projeto é nescessario remover os arquivos listados abaixo, eles são reconhecidos no projetos mesmo sem ter referência a eles no pom.xml e no web.xml, portanto não adianta somente comentar no pom e no web, tem que remover esses arquivos, eles são reconhecidos mesmo que estejam em subpastas no WEB-INF._
+
+-**Criar o arquivo /WEB-INF/mvc-config.xml**
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -103,7 +106,7 @@ Adicionando spring ao projeto maven.
 </beans>
 ```
 
--Criar o arquivo/WEB-INF/springsecurity.taglib.xml
+-**Criar o arquivo/WEB-INF/springsecurity.taglib.xml**
 
 ```xml
 <?xml version="1.0"?>
@@ -138,7 +141,7 @@ Adicionando spring ao projeto maven.
 	</function>
 </facelet-taglib>
 ```
--Criar o arquivo /WEB-INF/spring-security.xml
+-**Criar o arquivo /WEB-INF/spring-security.xml**
 
 ```xml
 <beans:beans xmlns="http://www.springframework.org/schema/security"
