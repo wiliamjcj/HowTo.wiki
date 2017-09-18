@@ -1,6 +1,6 @@
-Adicionando spring ao projeto maven.
+**Adicionando spring ao projeto maven.**
 
--Adicionar dependências ao pom.xml
+**-Adicionar dependências ao pom.xml**
 
 ```xml
 	        <properties>
@@ -54,7 +54,7 @@ Adicionando spring ao projeto maven.
 		</dependency>
 ```
 
--Adicionar ao web.xml
+**-Adicionar ao web.xml**
 
 ```xml
 	<listener>
